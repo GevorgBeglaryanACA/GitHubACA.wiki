@@ -1,2 +1,2 @@
 **Wiki**
-*Home[](https://github.com/GevorgBeglaryanACA/GitHubACA/wiki)
+* [Home](https://github.com/GevorgBeglaryanACA/GitHubACA/wiki)
